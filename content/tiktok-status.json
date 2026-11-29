@@ -1,10 +1,10 @@
 {
   "outcome": "started",
-  "started_at": "2026-11-24T07:02:14.022499-05:00",
+  "started_at": "2026-11-29T10:13:31.891556-05:00",
   "finished_at": null,
   "scheduled_through": "2026-10-08T18:00:00-04:00",
   "submitted_through": "2026-11-02T18:00:00-05:00",
-  "cookie_days_left": 87,
-  "available": 120,
+  "cookie_days_left": 82,
+  "available": 129,
   "planned": 14
 }
