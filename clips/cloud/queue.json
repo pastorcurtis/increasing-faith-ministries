@@ -2032,8 +2032,10 @@
     },
     {
       "file": "Respect_Stop_Embarrassing_Your_Spouse_in_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-11-16T11:27:19"
+      "posted": true,
+      "added_at": "2026-11-16T11:27:19",
+      "video_id": "1809841266760526",
+      "posted_at": "2026-12-01T04:25:43Z"
     },
     {
       "file": "Practical_kindness_meet_your_partner_whe_0m02s_square.mp4",
@@ -2093,8 +2095,8 @@
   ],
   "stats": {
     "total": 302,
-    "posted": 290,
-    "remaining": 12,
-    "last_updated": "2026-11-30T02:26:15Z"
+    "posted": 291,
+    "remaining": 11,
+    "last_updated": "2026-12-01T04:25:43Z"
   }
 }
