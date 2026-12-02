@@ -2053,8 +2053,10 @@
     },
     {
       "file": "The_antidote_to_growing_apart_1_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-11-16T11:27:19"
+      "posted": true,
+      "added_at": "2026-11-16T11:27:19",
+      "video_id": "4582682205305962",
+      "posted_at": "2026-12-02T16:34:07Z"
     },
     {
       "file": "No_it_s_not_too_late__you_re_right_on_ti_0m02s_square.mp4",
@@ -2099,8 +2101,8 @@
   ],
   "stats": {
     "total": 302,
-    "posted": 293,
-    "remaining": 9,
-    "last_updated": "2026-12-02T12:14:36Z"
+    "posted": 294,
+    "remaining": 8,
+    "last_updated": "2026-12-02T16:34:07Z"
   }
 }
