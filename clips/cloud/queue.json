@@ -2046,8 +2046,10 @@
     },
     {
       "file": "Stop_assuming__speak_up_before_bitternes_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-11-16T11:27:19"
+      "posted": true,
+      "added_at": "2026-11-16T11:27:19",
+      "video_id": "993554280114940",
+      "posted_at": "2026-12-02T12:14:36Z"
     },
     {
       "file": "The_antidote_to_growing_apart_1_0m02s_square.mp4",
@@ -2097,8 +2099,8 @@
   ],
   "stats": {
     "total": 302,
-    "posted": 292,
-    "remaining": 10,
-    "last_updated": "2026-12-01T09:43:24Z"
+    "posted": 293,
+    "remaining": 9,
+    "last_updated": "2026-12-02T12:14:36Z"
   }
 }
