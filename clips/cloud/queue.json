@@ -2081,8 +2081,10 @@
     },
     {
       "file": "We_Were_Made_Immortal_The_Original_Inten_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-11-29T10:13:53"
+      "posted": true,
+      "added_at": "2026-11-29T10:13:53",
+      "video_id": "1173636808548148",
+      "posted_at": "2026-12-04T21:48:14Z"
     },
     {
       "file": "She_Was_Already_Healed_Then_She_Changed_0m05s_square.mp4",
@@ -2107,8 +2109,8 @@
   ],
   "stats": {
     "total": 302,
-    "posted": 297,
-    "remaining": 5,
-    "last_updated": "2026-12-04T10:30:38Z"
+    "posted": 298,
+    "remaining": 4,
+    "last_updated": "2026-12-04T21:48:14Z"
   }
 }
