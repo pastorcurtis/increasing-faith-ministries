@@ -2074,8 +2074,10 @@
     },
     {
       "file": "You_re_the_righteous_standard__why_God_p_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-11-29T10:13:53"
+      "posted": true,
+      "added_at": "2026-11-29T10:13:53",
+      "video_id": "1562752146910858",
+      "posted_at": "2026-12-04T10:30:38Z"
     },
     {
       "file": "We_Were_Made_Immortal_The_Original_Inten_0m02s_square.mp4",
@@ -2105,8 +2107,8 @@
   ],
   "stats": {
     "total": 302,
-    "posted": 296,
-    "remaining": 6,
-    "last_updated": "2026-12-03T20:51:22Z"
+    "posted": 297,
+    "remaining": 5,
+    "last_updated": "2026-12-04T10:30:38Z"
   }
 }
