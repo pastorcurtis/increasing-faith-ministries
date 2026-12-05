@@ -2088,8 +2088,10 @@
     },
     {
       "file": "She_Was_Already_Healed_Then_She_Changed_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-11-29T10:13:53"
+      "posted": true,
+      "added_at": "2026-11-29T10:13:53",
+      "video_id": "1151748417650459",
+      "posted_at": "2026-12-05T02:45:24Z"
     },
     {
       "file": "Why_the_Rapture_Isn_t_in_the_Bible__and_0m02s_square.mp4",
@@ -2109,8 +2111,8 @@
   ],
   "stats": {
     "total": 302,
-    "posted": 298,
-    "remaining": 4,
-    "last_updated": "2026-12-04T21:48:14Z"
+    "posted": 299,
+    "remaining": 3,
+    "last_updated": "2026-12-05T02:45:24Z"
   }
 }
