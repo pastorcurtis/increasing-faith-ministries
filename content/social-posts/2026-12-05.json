@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-05",
+  "day": 6,
+  "theme": "Worship Reminder",
+  "themeType": "event_reminder",
+  "targetPage": "https://increasingfaith.net/visit.html",
+  "posts": {
+    "facebook": {
+      "content": "We gather to hear the King’s voice, to feel His presence.  \nFirst Saturday of each month, 12 PM, 24301 Telegraph, Southfield – a place where worship becomes life‑changing.  \nAnd every weekday, 8:15 AM, join the Hour of Power on Facebook Live, where the same fire breaks through our homes.  \n\nWill you step into the throne room today? Who’s coming with you?",
+      "hashtags": [
+        "#JesusIsLord",
+        "#KingdomOfGod",
+        "#KingdomCitizen"
+      ],
+      "cta": "\n\nJoin us for worship\nhttps://increasingfaith.net/visit.html",
+      "fullPost": "We gather to hear the King’s voice, to feel His presence.  \nFirst Saturday of each month, 12 PM, 24301 Telegraph, Southfield – a place where worship becomes life‑changing.  \nAnd every weekday, 8:15 AM, join the Hour of Power on Facebook Live, where the same fire breaks through our homes.  \n\nWill you step into the throne room today? Who’s coming with you?\n\nJoin us for worship\nhttps://increasingfaith.net/visit.html\n\n#JesusIsLord #KingdomOfGod #KingdomCitizen",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2026-12-05.png",
+      "pullQuote": "We gather to hear the King’s voice, to feel His presence.",
+      "attribution": "Worship Reminder"
+    },
+    "instagram": {
+      "content": "Come into the presence where the Kingdom gathers.  \nFirst Saturday each month, 12 PM, 24301 Telegraph, Southfield—our house of worship, a place the Lord has set apart.  \nAnd every weekday at 8:15 AM, join the Hour of Power on Facebook Live and let His word ignite your day.  \n\nWho will be with us this week?",
+      "hashtags": [
+        "#KingdomOfGod",
+        "#IncreasingFaith",
+        "#IFM",
+        "#KingdomCitizen",
+        "#KingdomLiving",
+        "#JesusIsLord",
+        "#Faith",
+        "#Jesus"
+      ],
+      "cta": "\n\nJoin us for worship → Link in bio",
+      "fullPost": "Come into the presence where the Kingdom gathers.  \nFirst Saturday each month, 12 PM, 24301 Telegraph, Southfield—our house of worship, a place the Lord has set apart.  \nAnd every weekday at 8:15 AM, join the Hour of Power on Facebook Live and let His word ignite your day.  \n\nWho will be with us this week?\n\nJoin us for worship → Link in bio\n\n#KingdomOfGod #IncreasingFaith #IFM #KingdomCitizen #KingdomLiving #JesusIsLord #Faith #Jesus"
+    },
+    "tiktok": {
+      "content": "Come worship where the Kingdom meets us—first Saturday each month at 12 PM, 24301 Telegraph, Southfield. And rise each weekday at 8:15 AM for the Hour of Power on Facebook Live. Let’s lift His name together. Who’s joining us today?",
+      "hashtags": [
+        "#Jesus",
+        "#Faith",
+        "#KingdomLiving",
+        "#IFM",
+        "#IncreasingFaith"
+      ],
+      "cta": "\n\nJoin us for worship → Link in bio",
+      "fullPost": "Come worship where the Kingdom meets us—first Saturday each month at 12 PM, 24301 Telegraph, Southfield. And rise each weekday at 8:15 AM for the Hour of Power on Facebook Live. Let’s lift His name together. Who’s joining us today?\n\nJoin us for worship → Link in bio\n\n#Jesus #Faith #KingdomLiving #IFM #IncreasingFaith"
+    }
+  },
+  "generatedAt": "2026-12-05T21:42:40.246Z"
+}
