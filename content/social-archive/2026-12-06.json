@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-06",
+  "day": 0,
+  "theme": "Pastoral Word",
+  "themeType": "pastoral_word",
+  "targetPage": "https://increasingfaith.net/about.html",
+  "posts": {
+    "facebook": {
+      "content": "Beloved, the Lord has placed a purpose in the pulse of your heart. When doubt whispers, remember Psalm 139:14—​you are fearfully and wonderfully made, equipped for the work He’s set before you. Step out today in the authority of Christ, proclaiming, “My God, I will fulfill the destiny you have written for me.”  \n\nWhat breakthrough has God already given you this week?",
+      "hashtags": [
+        "#JesusIsLord",
+        "#Jesus",
+        "#KingdomOfGod"
+      ],
+      "cta": "\n\nLearn more about our mission\nhttps://increasingfaith.net/about.html",
+      "fullPost": "Beloved, the Lord has placed a purpose in the pulse of your heart. When doubt whispers, remember Psalm 139:14—​you are fearfully and wonderfully made, equipped for the work He’s set before you. Step out today in the authority of Christ, proclaiming, “My God, I will fulfill the destiny you have written for me.”  \n\nWhat breakthrough has God already given you this week?\n\nLearn more about our mission\nhttps://increasingfaith.net/about.html\n\n#JesusIsLord #Jesus #KingdomOfGod",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2026-12-06.png",
+      "pullQuote": "You are fearfully and wonderfully made, equipped for the work He’s set before you.",
+      "attribution": "Psalm 139:14"
+    },
+    "instagram": {
+      "content": "My son, my daughter—God has already placed the victory in your hand. When fear whispers, declare Psalm 27:1: “The Lord is my light and my salvation.” Step into the promise today; the battle is already won. Will you stand in that authority now? What has God already delivered for you?",
+      "hashtags": [
+        "#KingdomOfGod",
+        "#IncreasingFaith",
+        "#IFM",
+        "#KingdomCitizen",
+        "#KingdomLiving",
+        "#Jesus",
+        "#JesusIsLord",
+        "#Faith"
+      ],
+      "cta": "\n\nLearn more about our mission → Link in bio",
+      "fullPost": "My son, my daughter—God has already placed the victory in your hand. When fear whispers, declare Psalm 27:1: “The Lord is my light and my salvation.” Step into the promise today; the battle is already won. Will you stand in that authority now? What has God already delivered for you?\n\nLearn more about our mission → Link in bio\n\n#KingdomOfGod #IncreasingFaith #IFM #KingdomCitizen #KingdomLiving #Jesus #JesusIsLord #Faith"
+    },
+    "tiktok": {
+      "content": "The Lord has placed a purpose in every breath you take. Walk today knowing His favor surrounds you—no circumstance can dim His light on you. Declare: I will stand firm in His promises. What breakthrough has God shown you this week?",
+      "hashtags": [
+        "#Faith",
+        "#KingdomCitizen",
+        "#KingdomLiving",
+        "#JesusIsLord",
+        "#IFM"
+      ],
+      "cta": "\n\nLearn more about our mission → Link in bio",
+      "fullPost": "The Lord has placed a purpose in every breath you take. Walk today knowing His favor surrounds you—no circumstance can dim His light on you. Declare: I will stand firm in His promises. What breakthrough has God shown you this week?\n\nLearn more about our mission → Link in bio\n\n#Faith #KingdomCitizen #KingdomLiving #JesusIsLord #IFM"
+    }
+  },
+  "generatedAt": "2026-12-06T21:37:38.399Z",
+  "postingResults": {
+    "facebook": {
+      "success": true,
+      "postId": "93332671526_1611716770992299",
+      "mode": "photo"
+    },
+    "instagram": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    },
+    "tiktok": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    }
+  },
+  "postedAt": "2026-12-06T21:37:44.008Z",
+  "testMode": false
+}
