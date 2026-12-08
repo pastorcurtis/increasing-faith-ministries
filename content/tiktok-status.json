@@ -1,10 +1,19 @@
 {
-  "outcome": "started",
+  "outcome": "partial",
   "started_at": "2026-12-07T21:33:34.089989-05:00",
-  "finished_at": null,
+  "finished_at": "2026-12-07T21:56:42.442585-05:00",
   "scheduled_through": "2026-10-08T18:00:00-04:00",
-  "submitted_through": "2026-12-09T18:00:00-05:00",
+  "submitted_through": "2026-12-14T18:00:00-05:00",
   "cookie_days_left": 73,
-  "available": 143,
-  "planned": 10
+  "available": 134,
+  "planned": 10,
+  "scheduled": 0,
+  "unverified": 9,
+  "failed": 1,
+  "failures": [
+    {
+      "clip": "If_five_dollars_gets_you_there_put_it_in_0m02s_reel.mp4",
+      "reason": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.tiktok.com/creator#/upload?scene=creator_center\nCall log:\n  - navigating to \"https://www.tiktok.com/creator#/upload?scene=creator_center\", waiting until \"domcontentloaded\"\n"
+    }
+  ]
 }
