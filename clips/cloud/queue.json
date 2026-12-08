@@ -2116,8 +2116,10 @@
     },
     {
       "file": "When_pride_kills_the_cost_of_public_chas_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "2779787072477006",
+      "posted_at": "2026-12-08T03:20:08Z"
     },
     {
       "file": "We_gave_our_baby_back_to_God__a_story_of_0m05s_square.mp4",
@@ -2212,7 +2214,8 @@
   ],
   "stats": {
     "total": 321,
-    "posted": 302,
-    "remaining": 19
+    "posted": 303,
+    "remaining": 18,
+    "last_updated": "2026-12-08T03:20:08Z"
   }
 }
