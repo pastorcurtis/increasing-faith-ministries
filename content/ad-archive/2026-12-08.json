@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "day": 2,
+  "label": "Prayer",
+  "destination": "https://increasingfaith.net/prayer.html",
+  "button": "SEND YOUR REQUEST",
+  "copy": {
+    "headline": "Your unspoken burden deserves real prayer",
+    "subhead": "No appointment, no membership—just people lifting your request to God",
+    "hook": "What are you carrying that no one else hears?",
+    "body": "Send your request and know a prayer team at Increasing Faith will take it to the throne. There is no form to fill, no class to attend—just honest need met with Kingdom authority. Will you let us pray for you today?"
+  },
+  "caption": "What are you carrying that no one else hears?\n\n→ https://increasingfaith.net/prayer.html\n\nSend your request and know a prayer team at Increasing Faith will take it to the throne. There is no form to fill, no class to attend—just honest need met with Kingdom authority. Will you let us pray for you today?\n\n#Intercession #KingdomPrayer #KingdomOfGod",
+  "hashtags": [
+    "#Intercession",
+    "#KingdomPrayer",
+    "#KingdomOfGod"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-08.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1614243137406329",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-09T02:19:15.567Z",
+  "testMode": false
+}
