@@ -2130,8 +2130,10 @@
     },
     {
       "file": "Children_Abusing_Their_Grandmother__Shoc_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1910529090380293",
+      "posted_at": "2026-12-09T00:32:02Z"
     },
     {
       "file": "When_a_Mom_Was_Hurt_by_Mother_s_Day_Givi_0m05s_square.mp4",
@@ -2216,8 +2218,8 @@
   ],
   "stats": {
     "total": 321,
-    "posted": 304,
-    "remaining": 17,
-    "last_updated": "2026-12-08T06:58:43Z"
+    "posted": 305,
+    "remaining": 16,
+    "last_updated": "2026-12-09T00:32:02Z"
   }
 }
