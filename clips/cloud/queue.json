@@ -2144,8 +2144,10 @@
     },
     {
       "file": "Why_I_Respect_and_Love_My_Parents_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1163242016111641",
+      "posted_at": "2026-12-10T04:53:24Z"
     },
     {
       "file": "When_recordings_expose_leaders_accusatio_0m02s_square.mp4",
@@ -2220,8 +2222,8 @@
   ],
   "stats": {
     "total": 321,
-    "posted": 306,
-    "remaining": 15,
-    "last_updated": "2026-12-09T05:19:12Z"
+    "posted": 307,
+    "remaining": 14,
+    "last_updated": "2026-12-10T04:53:24Z"
   }
 }
