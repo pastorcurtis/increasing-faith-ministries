@@ -2151,8 +2151,10 @@
     },
     {
       "file": "When_recordings_expose_leaders_accusatio_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1846733149939329",
+      "posted_at": "2026-12-10T09:11:49Z"
     },
     {
       "file": "Therapy_Over_It_s_a_Demon__Mental_Health_0m05s_square.mp4",
@@ -2222,8 +2224,8 @@
   ],
   "stats": {
     "total": 321,
-    "posted": 307,
-    "remaining": 14,
-    "last_updated": "2026-12-10T04:53:24Z"
+    "posted": 308,
+    "remaining": 13,
+    "last_updated": "2026-12-10T09:11:49Z"
   }
 }
