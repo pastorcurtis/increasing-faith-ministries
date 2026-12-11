@@ -2158,8 +2158,10 @@
     },
     {
       "file": "Therapy_Over_It_s_a_Demon__Mental_Health_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1494096799365198",
+      "posted_at": "2026-12-11T06:56:59Z"
     },
     {
       "file": "Why_honor_isn_t_money__honor_is_living_t_0m05s_square.mp4",
@@ -2224,8 +2226,8 @@
   ],
   "stats": {
     "total": 321,
-    "posted": 308,
-    "remaining": 13,
-    "last_updated": "2026-12-10T09:11:49Z"
+    "posted": 309,
+    "remaining": 12,
+    "last_updated": "2026-12-11T06:56:59Z"
   }
 }
