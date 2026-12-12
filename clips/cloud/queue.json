@@ -2179,8 +2179,10 @@
     },
     {
       "file": "I_honored_my_daughter_by_shutting_up_and_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1487092732847254",
+      "posted_at": "2026-12-12T10:52:50Z"
     },
     {
       "file": "Pastor_Don_t_emasculate_men_in_public_0m05s_square.mp4",
@@ -2230,8 +2232,8 @@
   ],
   "stats": {
     "total": 321,
-    "posted": 311,
-    "remaining": 10,
-    "last_updated": "2026-12-12T06:55:14Z"
+    "posted": 312,
+    "remaining": 9,
+    "last_updated": "2026-12-12T10:52:50Z"
   }
 }
