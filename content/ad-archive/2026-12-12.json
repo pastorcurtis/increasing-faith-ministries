@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "day": 6,
+  "label": "Give",
+  "destination": "https://increasingfaith.net/give.html",
+  "button": "SOW INTO THE WORK",
+  "copy": {
+    "headline": "Your partnership fuels Kingdom discipleship",
+    "subhead": "Every contribution equips believers to live out Scripture in their sphere",
+    "hook": "When you give, you step into the authority of the Great Commission.",
+    "body": "Pastor Curtis and Pastor Tammy see your support as a covenant partnership. Your seed finances training, outreach, and the spread of God’s truth. Join the work that advances the Kingdom today."
+  },
+  "caption": "When you give, you step into the authority of the Great Commission.\n\n→ https://increasingfaith.net/give.html\n\nPastor Curtis and Pastor Tammy see your support as a covenant partnership. Your seed finances training, outreach, and the spread of God’s truth. Join the work that advances the Kingdom today.\n\n#KingdomOfGod #IncreasingFaith #KingdomLiving",
+  "hashtags": [
+    "#KingdomOfGod",
+    "#IncreasingFaith",
+    "#KingdomLiving"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-12.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1619113930252583",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-13T06:46:56.284Z",
+  "testMode": false
+}
