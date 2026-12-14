@@ -2200,8 +2200,10 @@
     },
     {
       "file": "Don_t_honor_pastors_over_your_parents_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "2339729690091880",
+      "posted_at": "2026-12-14T09:20:56Z"
     },
     {
       "file": "Online_dishonor_why_it_escalates_and_hur_0m05s_square.mp4",
@@ -2241,7 +2243,8 @@
   ],
   "stats": {
     "total": 322,
-    "posted": 314,
-    "remaining": 8
+    "posted": 315,
+    "remaining": 7,
+    "last_updated": "2026-12-14T09:20:56Z"
   }
 }
