@@ -2214,8 +2214,10 @@
     },
     {
       "file": "You_Reap_What_You_Sow_Harvest_and_Conseq_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1722686359435171",
+      "posted_at": "2026-12-15T15:15:56Z"
     },
     {
       "file": "Dishonor_Karma_and_the_Church_s_Role_0m02s_square.mp4",
@@ -2245,8 +2247,8 @@
   ],
   "stats": {
     "total": 322,
-    "posted": 316,
-    "remaining": 6,
-    "last_updated": "2026-12-15T11:09:58Z"
+    "posted": 317,
+    "remaining": 5,
+    "last_updated": "2026-12-15T15:15:56Z"
   }
 }
