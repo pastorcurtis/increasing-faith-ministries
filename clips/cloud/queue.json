@@ -2207,8 +2207,10 @@
     },
     {
       "file": "Online_dishonor_why_it_escalates_and_hur_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "2766085887165563",
+      "posted_at": "2026-12-15T11:09:58Z"
     },
     {
       "file": "You_Reap_What_You_Sow_Harvest_and_Conseq_0m02s_square.mp4",
@@ -2243,8 +2245,8 @@
   ],
   "stats": {
     "total": 322,
-    "posted": 315,
-    "remaining": 7,
-    "last_updated": "2026-12-14T09:20:56Z"
+    "posted": 316,
+    "remaining": 6,
+    "last_updated": "2026-12-15T11:09:58Z"
   }
 }
