@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-15",
+  "day": 2,
+  "label": "Prayer",
+  "destination": "https://increasingfaith.net/prayer.html",
+  "button": "SEND YOUR REQUEST",
+  "copy": {
+    "headline": "You carry a prayer no one has heard yet",
+    "subhead": "A real request reaches real believers who will pray for you today",
+    "hook": "What weight are you holding that no one else knows?",
+    "body": "Submit your request and a pastor will lift it before the throne. No signup, no schedule, just honest prayer. Let the Kingdom hear what you have kept silent."
+  },
+  "caption": "What weight are you holding that no one else knows?\n\n→ https://increasingfaith.net/prayer.html\n\nSubmit your request and a pastor will lift it before the throne. No signup, no schedule, just honest prayer. Let the Kingdom hear what you have kept silent.\n\n#IFM #PrayerFocus #Intercession",
+  "hashtags": [
+    "#IFM",
+    "#PrayerFocus",
+    "#Intercession"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-15.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1621756929988283",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-15T14:45:09.681Z",
+  "testMode": false
+}
