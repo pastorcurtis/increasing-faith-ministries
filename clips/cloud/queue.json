@@ -2228,8 +2228,10 @@
     },
     {
       "file": "The_Danger_of_Mammon_When_Money_Becomes_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "2705969833251520",
+      "posted_at": "2026-12-16T09:25:33Z"
     },
     {
       "file": "Pastors_who_won_t_talk_unless_you_give_0m02s_square.mp4",
@@ -2389,8 +2391,8 @@
   ],
   "stats": {
     "total": 350,
-    "posted": 318,
-    "remaining": 32,
-    "last_updated": "2026-12-16T06:53:11Z"
+    "posted": 319,
+    "remaining": 31,
+    "last_updated": "2026-12-16T09:25:33Z"
   }
 }
