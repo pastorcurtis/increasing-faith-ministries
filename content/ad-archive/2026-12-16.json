@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "day": 3,
+  "label": "Visit",
+  "destination": "https://increasingfaith.net/visit.html",
+  "button": "PLAN YOUR VISIT",
+  "copy": {
+    "headline": "Your first step is a seat at 12 pm Saturday",
+    "subhead": "Come to 24301 Telegraph, Southfield, or join the Hour of Power online at 8:15 am",
+    "hook": "Ever wondered what a real Kingdom gathering feels like?",
+    "body": "Pastor Curtis and Pastor Tammy welcome you to First Saturday at 12 noon. The building is easy to find, parking is free, and the service is straightforward. If you prefer, log in for the Hour of Power at 8:15 am on weekdays. Will you choose to be present today?"
+  },
+  "caption": "Ever wondered what a real Kingdom gathering feels like?\n\n→ https://increasingfaith.net/visit.html\n\nPastor Curtis and Pastor Tammy welcome you to First Saturday at 12 noon. The building is easy to find, parking is free, and the service is straightforward. If you prefer, log in for the Hour of Power at 8:15 am on weekdays. Will you choose to be present today?\n\n#KingdomOfGod #IFM #ChurchFamily",
+  "hashtags": [
+    "#KingdomOfGod",
+    "#IFM",
+    "#ChurchFamily"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-16.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1623257476504895",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-16T23:21:05.423Z",
+  "testMode": false
+}
