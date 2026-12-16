@@ -2221,8 +2221,10 @@
     },
     {
       "file": "Dishonor_Karma_and_the_Church_s_Role_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "3448068495398489",
+      "posted_at": "2026-12-16T06:53:11Z"
     },
     {
       "file": "The_Danger_of_Mammon_When_Money_Becomes_0m02s_square.mp4",
@@ -2387,7 +2389,8 @@
   ],
   "stats": {
     "total": 350,
-    "posted": 317,
-    "remaining": 33
+    "posted": 318,
+    "remaining": 32,
+    "last_updated": "2026-12-16T06:53:11Z"
   }
 }
