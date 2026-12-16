@@ -1,20 +1,15 @@
 {
   "problems": {
-    "tiktok-tiktok-has-nothing-scheduled-after": {
-      "first_seen": "2026-12-14T02:43:57.581874+00:00",
-      "text": "**TikTok:** TikTok has nothing scheduled after Dec 14 18:00 -- the account is (or is about to go) quiet.",
-      "detections": 1
-    },
     "daily-social-media-no-post-was": {
       "first_seen": "2026-12-02T09:34:14.010746+00:00",
-      "text": "**Daily Social Media**: no post was archived on 7 of the last 7 eligible days (2026-12-07, 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13). The workflow runs may all look green -- its gate job can skip the posting job and still conclude success -- so believe the archive, not the checkmarks.",
-      "detections": 5
+      "text": "**Daily Social Media**: no post was archived on 6 of the last 7 eligible days (2026-12-09, 2026-12-10, 2026-12-11, 2026-12-12, 2026-12-13, 2026-12-14). The workflow runs may all look green -- its gate job can skip the posting job and still conclude success -- so believe the archive, not the checkmarks.",
+      "detections": 6
     },
     "ai-model-s-no-longer-exist": {
       "first_seen": "2026-10-28T17:29:04.463612+00:00",
       "text": "2 AI model(s) NO LONGER EXIST at the provider -- content generation will 404: `nvidia/nemotron-3-super-120b-a12b:free (social-agent/config.js -> OpenRouter (nemotron)); nvidia/nemotron-3-super-120b-a12b:free (newsletter-agent/config.js -> OpenRouter (nemotron))`. List what is actually served with `curl -H \"Authorization: Bearer $GROQ_API_KEY\" https://api.groq.com/openai/v1/models` or `curl https://openrouter.ai/api/v1/models`, then repoint the config.",
-      "detections": 17
+      "detections": 18
     }
   },
-  "last_run": "2026-12-14T02:43:57.581874+00:00"
+  "last_run": "2026-12-16T20:28:09.801258+00:00"
 }
