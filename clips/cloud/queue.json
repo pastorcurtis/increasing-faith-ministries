@@ -2235,8 +2235,10 @@
     },
     {
       "file": "Pastors_who_won_t_talk_unless_you_give_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1024356620732351",
+      "posted_at": "2026-12-16T22:01:42Z"
     },
     {
       "file": "When_the_Holy_Spirit_said_Don_t_move_0m05s_square.mp4",
@@ -2391,8 +2393,8 @@
   ],
   "stats": {
     "total": 350,
-    "posted": 319,
-    "remaining": 31,
-    "last_updated": "2026-12-16T09:25:33Z"
+    "posted": 320,
+    "remaining": 30,
+    "last_updated": "2026-12-16T22:01:42Z"
   }
 }
