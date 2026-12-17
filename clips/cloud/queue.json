@@ -2249,8 +2249,10 @@
     },
     {
       "file": "Don_t_discard_the_good_done_by_flawed_le_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-13T21:01:24"
+      "posted": true,
+      "added_at": "2026-12-13T21:01:24",
+      "video_id": "1836693311792771",
+      "posted_at": "2026-12-17T18:49:31Z"
     },
     {
       "file": "Wheat_and_tares_why_separation_is_happen_0m05s_square.mp4",
@@ -2485,7 +2487,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 321,
-    "remaining": 47
+    "posted": 322,
+    "remaining": 46,
+    "last_updated": "2026-12-17T18:49:31Z"
   }
 }
