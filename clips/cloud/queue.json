@@ -2242,8 +2242,10 @@
     },
     {
       "file": "When_the_Holy_Spirit_said_Don_t_move_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-07T11:54:25"
+      "posted": true,
+      "added_at": "2026-12-07T11:54:25",
+      "video_id": "1190880583881047",
+      "posted_at": "2026-12-17T01:42:12Z"
     },
     {
       "file": "Don_t_discard_the_good_done_by_flawed_le_0m05s_square.mp4",
@@ -2393,8 +2395,8 @@
   ],
   "stats": {
     "total": 350,
-    "posted": 320,
-    "remaining": 30,
-    "last_updated": "2026-12-16T22:01:42Z"
+    "posted": 321,
+    "remaining": 29,
+    "last_updated": "2026-12-17T01:42:12Z"
   }
 }
