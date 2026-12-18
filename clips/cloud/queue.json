@@ -2263,8 +2263,10 @@
     },
     {
       "file": "Spying_and_ostracism_in_cults_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "2416627482414033",
+      "posted_at": "2026-12-18T18:38:21Z"
     },
     {
       "file": "I_m_the_church__not_a_building_0m02s_square.mp4",
@@ -2489,8 +2491,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 323,
-    "remaining": 45,
-    "last_updated": "2026-12-18T00:12:00Z"
+    "posted": 324,
+    "remaining": 44,
+    "last_updated": "2026-12-18T18:38:21Z"
   }
 }
