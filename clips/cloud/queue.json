@@ -2256,8 +2256,10 @@
     },
     {
       "file": "Wheat_and_tares_why_separation_is_happen_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "2240789473465797",
+      "posted_at": "2026-12-18T00:12:00Z"
     },
     {
       "file": "Spying_and_ostracism_in_cults_0m02s_square.mp4",
@@ -2487,8 +2489,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 322,
-    "remaining": 46,
-    "last_updated": "2026-12-17T18:49:31Z"
+    "posted": 323,
+    "remaining": 45,
+    "last_updated": "2026-12-18T00:12:00Z"
   }
 }
