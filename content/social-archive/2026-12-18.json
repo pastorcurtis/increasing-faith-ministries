@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-18",
+  "day": 5,
+  "theme": "Kingdom Intelligence",
+  "themeType": "newsletter_teaser",
+  "targetPage": "https://increasingfaith.net/newsletter.html",
+  "posts": {
+    "facebook": {
+      "content": "The Kingdom Report reveals a hidden shift in the spiritual marketplace: a new decree from the throne that will unlock unprecedented divine favor for those who align their business with Kingdom principles. Pastor Curtis breaks down the exact steps to claim this release this week.  \n\nAre you ready to position your work under God’s new favor and see the harvest explode?",
+      "hashtags": [
+        "#KingdomOfGod",
+        "#IncreasingFaith",
+        "#IFM"
+      ],
+      "cta": "\n\nRead the full Kingdom Report\nhttps://increasingfaith.net/newsletter.html",
+      "fullPost": "The Kingdom Report reveals a hidden shift in the spiritual marketplace: a new decree from the throne that will unlock unprecedented divine favor for those who align their business with Kingdom principles. Pastor Curtis breaks down the exact steps to claim this release this week.  \n\nAre you ready to position your work under God’s new favor and see the harvest explode?\n\nRead the full Kingdom Report\nhttps://increasingfaith.net/newsletter.html\n\n#KingdomOfGod #IncreasingFaith #IFM",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2026-12-18.png",
+      "pullQuote": "Unlock unprecedented divine favor by aligning your business with Kingdom principles.",
+      "attribution": "Kingdom Intelligence"
+    },
+    "instagram": {
+      "content": "The Kingdom Report reveals why the new “Harvest Law” decree will shift every believer’s provision starting next week. Pastor Curtis breaks down the biblical basis and the exact steps to claim it now—before the window closes.  \n\nAre you ready to position yourself in the coming overflow?  \n\nDouble‑tap if you’re prepared to step into the breakthrough.",
+      "hashtags": [
+        "#KingdomOfGod",
+        "#IncreasingFaith",
+        "#IFM",
+        "#Jesus",
+        "#JesusIsLord",
+        "#Faith",
+        "#KingdomLiving",
+        "#KingdomCitizen"
+      ],
+      "cta": "\n\nRead the full Kingdom Report → Link in bio",
+      "fullPost": "The Kingdom Report reveals why the new “Harvest Law” decree will shift every believer’s provision starting next week. Pastor Curtis breaks down the biblical basis and the exact steps to claim it now—before the window closes.  \n\nAre you ready to position yourself in the coming overflow?  \n\nDouble‑tap if you’re prepared to step into the breakthrough.\n\nRead the full Kingdom Report → Link in bio\n\n#KingdomOfGod #IncreasingFaith #IFM #Jesus #JesusIsLord #Faith #KingdomLiving #KingdomCitizen"
+    },
+    "tiktok": {
+      "content": "The Kingdom Report reveals why the new “spiritual harvest” law in Acts 15 will shift every believer’s authority this week. Pastor Curtis breaks the exact steps to claim that power now. How will you position yourself when the Kingdom moves?",
+      "hashtags": [
+        "#Faith",
+        "#KingdomLiving",
+        "#JesusIsLord",
+        "#Jesus",
+        "#IFM"
+      ],
+      "cta": "\n\nRead the full Kingdom Report → Link in bio",
+      "fullPost": "The Kingdom Report reveals why the new “spiritual harvest” law in Acts 15 will shift every believer’s authority this week. Pastor Curtis breaks the exact steps to claim that power now. How will you position yourself when the Kingdom moves?\n\nRead the full Kingdom Report → Link in bio\n\n#Faith #KingdomLiving #JesusIsLord #Jesus #IFM"
+    }
+  },
+  "generatedAt": "2026-12-18T18:38:34.626Z",
+  "postingResults": {
+    "facebook": {
+      "success": true,
+      "postId": "93332671526_1625228402974469",
+      "mode": "photo"
+    },
+    "instagram": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    },
+    "tiktok": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    }
+  },
+  "postedAt": "2026-12-18T18:38:39.278Z",
+  "testMode": false
+}
