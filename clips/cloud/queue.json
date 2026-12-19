@@ -2277,8 +2277,10 @@
     },
     {
       "file": "Expose_darkness__don_t_throw_people_away_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "1155405050647059",
+      "posted_at": "2026-12-19T18:05:53Z"
     },
     {
       "file": "Affirmation_I_am_the_Ecclesia_0m02s_square.mp4",
@@ -2493,8 +2495,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 325,
-    "remaining": 43,
-    "last_updated": "2026-12-19T00:06:21Z"
+    "posted": 326,
+    "remaining": 42,
+    "last_updated": "2026-12-19T18:05:53Z"
   }
 }
