@@ -2270,8 +2270,10 @@
     },
     {
       "file": "I_m_the_church__not_a_building_0m02s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "2230146487882200",
+      "posted_at": "2026-12-19T00:06:21Z"
     },
     {
       "file": "Expose_darkness__don_t_throw_people_away_0m02s_square.mp4",
@@ -2491,8 +2493,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 324,
-    "remaining": 44,
-    "last_updated": "2026-12-18T18:38:21Z"
+    "posted": 325,
+    "remaining": 43,
+    "last_updated": "2026-12-19T00:06:21Z"
   }
 }
