@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "day": 0,
+  "label": "Start Here",
+  "destination": "https://increasingfaith.net/",
+  "button": "START HERE",
+  "copy": {
+    "headline": "Your front door to the Kingdom is waiting",
+    "subhead": "Step through the portal where Scripture meets daily life",
+    "hook": "Ever feel faith is just a distant circle?",
+    "body": "Pastor Curtis and Pastor Tammy have built a place where God's word becomes your daily reality. The site opens that door—no extra steps, just the truth. Walk in now and claim the authority you were given."
+  },
+  "caption": "Ever feel faith is just a distant circle?\n\n→ https://increasingfaith.net/\n\nPastor Curtis and Pastor Tammy have built a place where God's word becomes your daily reality. The site opens that door—no extra steps, just the truth. Walk in now and claim the authority you were given.\n\n#IncreasingFaith #Faith #KingdomOfGod",
+  "hashtags": [
+    "#IncreasingFaith",
+    "#Faith",
+    "#KingdomOfGod"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-20.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1627400749423901",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-20T20:29:19.548Z",
+  "testMode": false
+}
