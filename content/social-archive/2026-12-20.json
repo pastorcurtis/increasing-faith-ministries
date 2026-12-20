@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-20",
+  "day": 0,
+  "theme": "Pastoral Word",
+  "themeType": "pastoral_word",
+  "targetPage": "https://increasingfaith.net/about.html",
+  "posts": {
+    "facebook": {
+      "content": "Brothers and sisters, the Lord has declared in Isaiah 40:31 that those who trust Him “will soar on wings like eagles.” When doubt clouds your path, remember: your strength is not in your flesh but in the One who raised Christ from the grave. Rise now, walk in the authority He has given you, and declare victory over every circumstance.  \n\nWhat breakthrough has God given you this week? Share it below.",
+      "hashtags": [
+        "#KingdomCitizen",
+        "#IncreasingFaith",
+        "#KingdomLiving"
+      ],
+      "cta": "\n\nLearn more about our mission\nhttps://increasingfaith.net/about.html",
+      "fullPost": "Brothers and sisters, the Lord has declared in Isaiah 40:31 that those who trust Him “will soar on wings like eagles.” When doubt clouds your path, remember: your strength is not in your flesh but in the One who raised Christ from the grave. Rise now, walk in the authority He has given you, and declare victory over every circumstance.  \n\nWhat breakthrough has God given you this week? Share it below.\n\nLearn more about our mission\nhttps://increasingfaith.net/about.html\n\n#KingdomCitizen #IncreasingFaith #KingdomLiving",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2026-12-20.png",
+      "pullQuote": "Rise now, walk in the authority He has given you, and declare victory.",
+      "attribution": "Isaiah 40:31"
+    },
+    "instagram": {
+      "content": "My son, the enemy whispers that your worth is measured by the world’s approval. But the Psalmist declares, “You are fearfully and wonderfully made” (Ps 139:14). Stand in that truth—your identity is sealed in Christ, not in circumstance. Declare today: I will walk in the confidence of God’s design. How has God’s affirmation reshaped your walk?",
+      "hashtags": [
+        "#KingdomCitizen",
+        "#JesusIsLord",
+        "#KingdomOfGod",
+        "#IncreasingFaith",
+        "#Faith",
+        "#IFM",
+        "#Jesus",
+        "#KingdomLiving"
+      ],
+      "cta": "\n\nLearn more about our mission → Link in bio",
+      "fullPost": "My son, the enemy whispers that your worth is measured by the world’s approval. But the Psalmist declares, “You are fearfully and wonderfully made” (Ps 139:14). Stand in that truth—your identity is sealed in Christ, not in circumstance. Declare today: I will walk in the confidence of God’s design. How has God’s affirmation reshaped your walk?\n\nLearn more about our mission → Link in bio\n\n#KingdomCitizen #JesusIsLord #KingdomOfGod #IncreasingFaith #Faith #IFM #Jesus #KingdomLiving"
+    },
+    "tiktok": {
+      "content": "Brother, sister—God’s promise stands: “I will never leave nor forsake you” (Heb 13:5). Walk today trusting His hand, not your fear. Declare His presence over every step. What’s one way you’ve felt His faithfulness this week?",
+      "hashtags": [
+        "#IFM",
+        "#KingdomCitizen",
+        "#Faith",
+        "#Jesus",
+        "#KingdomLiving"
+      ],
+      "cta": "\n\nLearn more about our mission → Link in bio",
+      "fullPost": "Brother, sister—God’s promise stands: “I will never leave nor forsake you” (Heb 13:5). Walk today trusting His hand, not your fear. Declare His presence over every step. What’s one way you’ve felt His faithfulness this week?\n\nLearn more about our mission → Link in bio\n\n#IFM #KingdomCitizen #Faith #Jesus #KingdomLiving"
+    }
+  },
+  "generatedAt": "2026-12-20T18:08:42.514Z",
+  "postingResults": {
+    "facebook": {
+      "success": true,
+      "postId": "93332671526_1627296086101034",
+      "mode": "photo"
+    },
+    "instagram": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    },
+    "tiktok": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    }
+  },
+  "postedAt": "2026-12-20T18:08:47.381Z",
+  "testMode": false
+}
