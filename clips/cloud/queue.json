@@ -2291,8 +2291,10 @@
     },
     {
       "file": "BCV_Hebrews_80m50s_p6_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "1160574640114045",
+      "posted_at": "2026-12-20T18:08:23Z"
     },
     {
       "file": "BCV_Hebrews_64m52s_p5_square.mp4",
@@ -2497,8 +2499,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 327,
-    "remaining": 41,
-    "last_updated": "2026-12-19T23:43:31Z"
+    "posted": 328,
+    "remaining": 40,
+    "last_updated": "2026-12-20T18:08:23Z"
   }
 }
