@@ -1,23 +1,10 @@
 {
-  "outcome": "partial",
-  "started_at": "2026-12-13T20:54:39.691228-05:00",
-  "finished_at": "2026-12-13T22:15:43.424876-05:00",
+  "outcome": "started",
+  "started_at": "2026-12-20T07:09:01.870236-05:00",
+  "finished_at": null,
   "scheduled_through": "2026-12-19T18:00:00-05:00",
   "submitted_through": "2026-12-19T18:00:00-05:00",
-  "cookie_days_left": 67,
-  "available": 128,
-  "planned": 13,
-  "scheduled": 11,
-  "unverified": 0,
-  "failed": 2,
-  "failures": [
-    {
-      "clip": "Know_the_seasons_wisdom_from_the_sons_of_0m05s_reel.mp4",
-      "reason": "Locator.set_input_files: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"input[type='file']\").first\n"
-    },
-    {
-      "clip": "Knowing_God_s_will_makes_you_unstoppable_0m02s_reel.mp4",
-      "reason": "schedule picker raised: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"combobox\", name=\"Select date\")\n    - locator resolved to <div tabindex=\"0\" role=\"combobox\" data-open=\"false\" aria-haspopup=\"true\" data-form-control=\"\" aria-expanded=\"false\" aria-label=\"Select date"
-    }
-  ]
+  "cookie_days_left": 61,
+  "available": 170,
+  "planned": 14
 }
