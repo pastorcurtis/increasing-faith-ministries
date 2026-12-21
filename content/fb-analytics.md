@@ -1,7 +1,7 @@
 # IFM Facebook Report: last 30 days
-_Generated 2026-12-15 10:27 UTC_
+_Generated 2026-12-21 21:23 UTC_
 
-**Increasing Faith Ministries**: 1,418 followers · 1,418 likes
+**Increasing Faith Ministries**: 1,419 followers · 1,419 likes
 Instagram: no Instagram professional account linked to this Page
 
 | Page metric (30-day total) | Value |
@@ -16,33 +16,33 @@ Instagram: no Instagram professional account linked to this Page
 
 | Type | Posts | Avg reach | Avg reactions+comments+shares |
 |---|---|---|---|
-| Clip | 69 | – | 0.1 |
+| Clip | 71 | – | 0.2 |
 | Website ad / image | 46 | – | 0.0 |
 
 ## Top 10 clips
 
 | Date | Clip | Views | Avg watch | Engagement |
 |---|---|---|---|---|
-| 2026-11-17 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/2344651179706220) | – | –s | 2 |
+| 2026-12-15 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/1841559793777349) | – | –s | 8 |
 | 2026-12-10 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/2570058846813893) | – | –s | 1 |
 | 2026-12-09 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/1955915375379949) | – | –s | 1 |
 | 2026-12-08 | [ifm](https://www.facebook.com/1540888218075155/videos/1155399337236663) | – | –s | 1 |
 | 2026-12-04 | [IFM](https://www.facebook.com/1540888218075155/videos/1903708871068833) | – | –s | 1 |
-| 2026-12-14 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/2185086958759167) | – | –s | 0 |
-| 2026-12-14 | [Stop scrolling. This is for you. What stood out?](https://www.facebook.com/reel/2339729690091880/) | – | –s | 0 |
-| 2026-12-13 | [The truth cuts deep, but it sets you free. Who felt that?](https://www.facebook.com/reel/3001361510223606/) | – | –s | 0 |
-| 2026-12-13 | [I challenge you to listen to this and not be changed.](https://www.facebook.com/reel/2157413948214304/) | – | –s | 0 |
-| 2026-12-12 | [How many of you have been believing the wrong thing about this?](https://www.facebook.com/reel/1487092732847254/) | – | –s | 0 |
+| 2026-12-21 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/1895005344850259) | – | –s | 0 |
+| 2026-12-21 | [This is not church as usual. This is Kingdom.](https://www.facebook.com/reel/1498483081645575/) | – | –s | 0 |
+| 2026-12-20 | [Listen to this twice. Then tell me what the Spirit revealed to you.](https://www.facebook.com/reel/1160574640114045/) | – | –s | 0 |
+| 2026-12-19 | [The truth cuts deep, but it sets you free. Who felt that?](https://www.facebook.com/reel/1917274622596662/) | – | –s | 0 |
+| 2026-12-19 | [Stop scrolling. This is for you. What stood out?](https://www.facebook.com/reel/1155405050647059/) | – | –s | 0 |
 
 ## Top 5 other posts
 
 | Date | Type | Post | Reach | Engagement |
 |---|---|---|---|---|
-| 2026-12-14 | Website ad / image | [Ever feel faith is a distant circle with no doorway?](https://www.facebook.com/1540888218075155/posts/1620222073475102) | – | 0 |
-| 2026-12-13 | Website ad / image | [When you give, you step into the authority of the Great Commission.](https://www.facebook.com/1540888218075155/posts/1619113930252583) | – | 0 |
-| 2026-12-12 | Website ad / image | [Are you tired of empty feeds that promise more than they deliver?](https://www.facebook.com/1540888218075155/posts/1618027723694537) | – | 0 |
-| 2026-12-11 | Website ad / image | [Do you hear the quiet voice of God and find no one to answer?](https://www.facebook.com/1540888218075155/posts/1616853250478651) | – | 0 |
-| 2026-12-10 | Website ad / image | [You’ve considered the service—now choose a time and walk through the d](https://www.facebook.com/1540888218075155/posts/1615619647268678) | – | 0 |
+| 2026-12-20 | Website ad / image | [Ever feel faith is just a distant circle?](https://www.facebook.com/1540888218075155/posts/1627400749423901) | – | 0 |
+| 2026-12-20 | Website ad / image | [Brothers and sisters, the Lord has declared in Isaiah 40:31 that those](https://www.facebook.com/1540888218075155/posts/1627296086101034) | – | 0 |
+| 2026-12-19 | Website ad / image | [What kingdom impact will your generosity create today?](https://www.facebook.com/1540888218075155/posts/1626344352862874) | – | 0 |
+| 2026-12-19 | Website ad / image | [We’re gathering the Kingdom together.](https://www.facebook.com/1540888218075155/posts/1626263306204312) | – | 0 |
+| 2026-12-18 | Website ad / image | [Do you crave truth that steadies your steps, not another feed of fluff](https://www.facebook.com/1540888218075155/posts/1625324122964897) | – | 0 |
 
 ## Metrics Meta did not return
 
