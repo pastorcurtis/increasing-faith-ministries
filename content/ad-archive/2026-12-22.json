@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "day": 2,
+  "label": "Prayer",
+  "destination": "https://increasingfaith.net/prayer.html",
+  "button": "SEND YOUR REQUEST",
+  "copy": {
+    "headline": "You carry a prayer no one has heard yet",
+    "subhead": "A real request reaches real believers who will lift it in prayer",
+    "hook": "What if the weight you bear could be laid before a listening heart?",
+    "body": "There is no sign‑up, no schedule, no performance required. Send your request and Pastor Curtis, Pastor Tammy, and the IFM prayer team will bring it before the throne. Experience the relief of a prayer answered by people who truly care."
+  },
+  "caption": "What if the weight you bear could be laid before a listening heart?\n\n→ https://increasingfaith.net/prayer.html\n\nThere is no sign‑up, no schedule, no performance required. Send your request and Pastor Curtis, Pastor Tammy, and the IFM prayer team will bring it before the throne. Experience the relief of a prayer answered by people who truly care.\n\n#IncreasingFaith #KingdomOfGod #KingdomPrayer",
+  "hashtags": [
+    "#IncreasingFaith",
+    "#KingdomOfGod",
+    "#KingdomPrayer"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-22.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1629782002519109",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-22T21:50:20.284Z",
+  "testMode": false
+}
