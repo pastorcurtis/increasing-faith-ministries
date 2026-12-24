@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "day": 4,
+  "theme": "Prayer Focus",
+  "themeType": "prayer_focus",
+  "targetPage": "https://increasingfaith.net/prayer.html",
+  "posts": {
+    "facebook": {
+      "content": "Family – We stand on God’s promise that He builds unshakable homes. Father, we declare every household under Your reign is fortified by love, wisdom, and peace. Your Spirit reigns in every conversation, every decision, every child’s heart. May the blood of Christ seal unity and protection now.  \n\nIf you stand in agreement, drop a 🙏.  Share your own petition below.",
+      "hashtags": [
+        "#IFM",
+        "#KingdomPrayer",
+        "#IncreasingFaith"
+      ],
+      "cta": "\n\nSubmit your prayer request\nhttps://increasingfaith.net/prayer.html",
+      "fullPost": "Family – We stand on God’s promise that He builds unshakable homes. Father, we declare every household under Your reign is fortified by love, wisdom, and peace. Your Spirit reigns in every conversation, every decision, every child’s heart. May the blood of Christ seal unity and protection now.  \n\nIf you stand in agreement, drop a 🙏.  Share your own petition below.\n\nSubmit your prayer request\nhttps://increasingfaith.net/prayer.html\n\n#IFM #KingdomPrayer #IncreasingFaith",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2026-12-24.png",
+      "pullQuote": "We stand on God’s promise that He builds unshakable homes.",
+      "attribution": "Prayer Focus"
+    },
+    "instagram": {
+      "content": "Family – We stand on the promise that a godly household is the foundation of a kingdom city.  \nFather, we declare every marriage sealed by Your covenant, every child raised in Your truth, and every generational curse broken. Your peace reigns over every dinner table.  \n\nIf you’re standing in agreement, drop a 🙏. Share your own prayer need below.",
+      "hashtags": [
+        "#KingdomPrayer",
+        "#PrayerFocus",
+        "#Intercession",
+        "#KingdomLiving",
+        "#Prayer",
+        "#IFM",
+        "#IncreasingFaith",
+        "#KingdomOfGod"
+      ],
+      "cta": "\n\nSubmit your prayer request → Link in bio",
+      "fullPost": "Family – We stand on the promise that a godly household is the foundation of a kingdom city.  \nFather, we declare every marriage sealed by Your covenant, every child raised in Your truth, and every generational curse broken. Your peace reigns over every dinner table.  \n\nIf you’re standing in agreement, drop a 🙏. Share your own prayer need below.\n\nSubmit your prayer request → Link in bio\n\n#KingdomPrayer #PrayerFocus #Intercession #KingdomLiving #Prayer #IFM #IncreasingFaith #KingdomOfGod"
+    },
+    "tiktok": {
+      "content": "Family — We’re in a season of broken ties and silent dinners. Father, we declare Your peace covering every home, restoration flowing through each heart, love reigniting like fire. Speak unity, speak forgiveness. Drop 🙏 if you stand, or type your need below.",
+      "hashtags": [
+        "#IncreasingFaith",
+        "#Intercession",
+        "#KingdomLiving",
+        "#PrayerFocus",
+        "#IFM"
+      ],
+      "cta": "\n\nSubmit your prayer request → Link in bio",
+      "fullPost": "Family — We’re in a season of broken ties and silent dinners. Father, we declare Your peace covering every home, restoration flowing through each heart, love reigniting like fire. Speak unity, speak forgiveness. Drop 🙏 if you stand, or type your need below.\n\nSubmit your prayer request → Link in bio\n\n#IncreasingFaith #Intercession #KingdomLiving #PrayerFocus #IFM"
+    }
+  },
+  "generatedAt": "2026-12-24T19:46:37.289Z",
+  "postingResults": {
+    "facebook": {
+      "success": true,
+      "postId": "93332671526_1632060258957950",
+      "mode": "photo"
+    },
+    "instagram": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    },
+    "tiktok": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    }
+  },
+  "postedAt": "2026-12-24T19:46:44.585Z",
+  "testMode": false
+}
