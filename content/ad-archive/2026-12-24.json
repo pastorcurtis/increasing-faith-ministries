@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "day": 4,
+  "label": "Community",
+  "destination": "https://increasingfaith.net/community.html",
+  "button": "FIND YOUR PEOPLE",
+  "copy": {
+    "headline": "You’re walking the faith alone, but the body is waiting",
+    "subhead": "A real discipleship community stands ready to walk beside you",
+    "hook": "Do you feel the silence of a solitary prayer?",
+    "body": "Pastor Curtis and Pastor Tammy have gathered believers who speak the same language of Scripture. In this community you will study, serve, and be held accountable. Click to see how you can belong."
+  },
+  "caption": "Do you feel the silence of a solitary prayer?\n\n→ https://increasingfaith.net/community.html\n\nPastor Curtis and Pastor Tammy have gathered believers who speak the same language of Scripture. In this community you will study, serve, and be held accountable. Click to see how you can belong.\n\n#KingdomCommunity #IFM #ChurchFamily",
+  "hashtags": [
+    "#KingdomCommunity",
+    "#IFM",
+    "#ChurchFamily"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-24.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1632141298949846",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-24T21:52:05.386Z",
+  "testMode": false
+}
