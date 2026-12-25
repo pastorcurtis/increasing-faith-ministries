@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "day": 5,
+  "label": "Kingdom Report",
+  "destination": "https://increasingfaith.net/newsletter.html",
+  "button": "GET THE REPORT",
+  "copy": {
+    "headline": "Your inbox deserves Kingdom signal, not noise",
+    "subhead": "Monthly report from Pastor Curtis and Pastor Tammy, real biblical insight",
+    "hook": "Are you tired of empty feeds and craving real Kingdom intelligence?",
+    "body": "The Kingdom Report cuts through the chatter. Each month Pastor Curtis and Pastor Tammy deliver scripture‑grounded analysis you can act on. Subscribe and let the signal replace the static. Your walk will reflect the authority of the Word."
+  },
+  "caption": "Are you tired of empty feeds and craving real Kingdom intelligence?\n\n→ https://increasingfaith.net/newsletter.html\n\nThe Kingdom Report cuts through the chatter. Each month Pastor Curtis and Pastor Tammy deliver scripture‑grounded analysis you can act on. Subscribe and let the signal replace the static. Your walk will reflect the authority of the Word.\n\n#IFM #KingdomTeaching #IncreasingFaith",
+  "hashtags": [
+    "#IFM",
+    "#KingdomTeaching",
+    "#IncreasingFaith"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-25.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1633380345492608",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-25T21:51:32.488Z",
+  "testMode": false
+}
