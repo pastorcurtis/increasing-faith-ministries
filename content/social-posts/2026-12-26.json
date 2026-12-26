@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-26",
+  "day": 6,
+  "theme": "Worship Reminder",
+  "themeType": "event_reminder",
+  "targetPage": "https://increasingfaith.net/visit.html",
+  "posts": {
+    "facebook": {
+      "content": "We’re gathering for worship, and you’re invited.  \nFirst Saturday of each month, 12 PM, 24301 Telegraph, Southfield MI – the place where the Kingdom meets the streets.  \nAnd every weekday, 8:15 AM, join our Hour of Power live on Facebook as we lift the name of Jesus together.  \n\nWill you be there this week? Tag a friend who needs this word.",
+      "hashtags": [
+        "#Faith",
+        "#JesusIsLord",
+        "#Jesus"
+      ],
+      "cta": "\n\nJoin us for worship\nhttps://increasingfaith.net/visit.html",
+      "fullPost": "We’re gathering for worship, and you’re invited.  \nFirst Saturday of each month, 12 PM, 24301 Telegraph, Southfield MI – the place where the Kingdom meets the streets.  \nAnd every weekday, 8:15 AM, join our Hour of Power live on Facebook as we lift the name of Jesus together.  \n\nWill you be there this week? Tag a friend who needs this word.\n\nJoin us for worship\nhttps://increasingfaith.net/visit.html\n\n#Faith #JesusIsLord #Jesus",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2026-12-26.png",
+      "pullQuote": "We’re gathering for worship, and you’re invited",
+      "attribution": "Worship Reminder"
+    },
+    "instagram": {
+      "content": "We gather to lift His name, and you’re invited to sit at the foot of the throne.  \nFirst Saturday each month, 12 PM — 24301 Telegraph, Southfield.  \nEvery weekday, 8:15 AM — Hour of Power live on Facebook.  \n\nCome ready to hear His Word, feel His presence, and walk out empowered.  \n\nWho’s joining us this week?",
+      "hashtags": [
+        "#JesusIsLord",
+        "#IncreasingFaith",
+        "#KingdomOfGod",
+        "#KingdomCitizen",
+        "#Faith",
+        "#KingdomLiving",
+        "#IFM",
+        "#Jesus"
+      ],
+      "cta": "\n\nJoin us for worship → Link in bio",
+      "fullPost": "We gather to lift His name, and you’re invited to sit at the foot of the throne.  \nFirst Saturday each month, 12 PM — 24301 Telegraph, Southfield.  \nEvery weekday, 8:15 AM — Hour of Power live on Facebook.  \n\nCome ready to hear His Word, feel His presence, and walk out empowered.  \n\nWho’s joining us this week?\n\nJoin us for worship → Link in bio\n\n#JesusIsLord #IncreasingFaith #KingdomOfGod #KingdomCitizen #Faith #KingdomLiving #IFM #Jesus"
+    },
+    "tiktok": {
+      "content": "We’re gathering the Kingdom at 12 PM first Saturday each month, 24301 Telegraph, Southfield. And every weekday at 8:15 AM, the Hour of Power streams live on Facebook. Come experience God’s presence—physically or virtually. Who’s meeting the King with us today?",
+      "hashtags": [
+        "#Jesus",
+        "#KingdomCitizen",
+        "#KingdomOfGod",
+        "#JesusIsLord",
+        "#IncreasingFaith"
+      ],
+      "cta": "\n\nJoin us for worship → Link in bio",
+      "fullPost": "We’re gathering the Kingdom at 12 PM first Saturday each month, 24301 Telegraph, Southfield. And every weekday at 8:15 AM, the Hour of Power streams live on Facebook. Come experience God’s presence—physically or virtually. Who’s meeting the King with us today?\n\nJoin us for worship → Link in bio\n\n#Jesus #KingdomCitizen #KingdomOfGod #JesusIsLord #IncreasingFaith"
+    }
+  },
+  "generatedAt": "2026-12-26T18:38:20.846Z"
+}
