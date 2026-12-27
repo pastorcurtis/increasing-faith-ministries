@@ -1,10 +1,39 @@
 {
-  "outcome": "started",
+  "outcome": "partial",
   "started_at": "2026-12-27T07:00:04.648046-05:00",
-  "finished_at": null,
-  "scheduled_through": "2026-12-27T18:00:00-05:00",
-  "submitted_through": "2026-12-27T18:00:00-05:00",
+  "finished_at": "2026-12-27T07:16:21.334125-05:00",
+  "scheduled_through": "2026-12-31T18:00:00-05:00",
+  "submitted_through": "2026-12-31T18:00:00-05:00",
   "cookie_days_left": 54,
-  "available": 157,
-  "planned": 14
+  "available": 149,
+  "planned": 14,
+  "scheduled": 8,
+  "unverified": 0,
+  "failed": 6,
+  "failures": [
+    {
+      "clip": "Blast_from_the_Past_26m00s_p6_reel.mp4",
+      "reason": "No confirmation that the post landed (slot Jan 1, 9:00 AM still holds 0 row(s)) -- see tiktok-result.png"
+    },
+    {
+      "clip": "Blast_from_the_Past_6m00s_p2_reel.mp4",
+      "reason": "No confirmation that the post landed (slot Jan 1, 6:00 PM still holds 0 row(s)) -- see tiktok-result.png"
+    },
+    {
+      "clip": "Call_no_man_your_Father_11m00s_p3_reel.mp4",
+      "reason": "No confirmation that the post landed (slot Jan 2, 9:00 AM still holds 0 row(s)) -- see tiktok-result.png"
+    },
+    {
+      "clip": "Call_no_man_your_Father_16m00s_p4_reel.mp4",
+      "reason": "No confirmation that the post landed (slot Jan 2, 6:00 PM still holds 0 row(s)) -- see tiktok-result.png"
+    },
+    {
+      "clip": "Call_no_man_your_Father_1m00s_p1_reel.mp4",
+      "reason": "Could not find file upload input on TikTok page"
+    },
+    {
+      "clip": "Call_no_man_your_Father_21m00s_p5_reel.mp4",
+      "reason": "No confirmation that the post landed (slot Jan 3, 6:00 PM still holds 0 row(s)) -- see tiktok-result.png"
+    }
+  ]
 }
