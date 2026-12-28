@@ -1,7 +1,7 @@
 # IFM Facebook Report: last 30 days
-_Generated 2026-12-21 21:23 UTC_
+_Generated 2026-12-28 23:07 UTC_
 
-**Increasing Faith Ministries**: 1,419 followers · 1,419 likes
+**Increasing Faith Ministries**: 1,420 followers · 1,420 likes
 Instagram: no Instagram professional account linked to this Page
 
 | Page metric (30-day total) | Value |
@@ -16,7 +16,7 @@ Instagram: no Instagram professional account linked to this Page
 
 | Type | Posts | Avg reach | Avg reactions+comments+shares |
 |---|---|---|---|
-| Clip | 71 | – | 0.2 |
+| Clip | 70 | – | 0.2 |
 | Website ad / image | 46 | – | 0.0 |
 
 ## Top 10 clips
@@ -28,21 +28,21 @@ Instagram: no Instagram professional account linked to this Page
 | 2026-12-09 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/1955915375379949) | – | –s | 1 |
 | 2026-12-08 | [ifm](https://www.facebook.com/1540888218075155/videos/1155399337236663) | – | –s | 1 |
 | 2026-12-04 | [IFM](https://www.facebook.com/1540888218075155/videos/1903708871068833) | – | –s | 1 |
-| 2026-12-21 | [Kingdom Teaching](https://www.facebook.com/1540888218075155/videos/1895005344850259) | – | –s | 0 |
-| 2026-12-21 | [This is not church as usual. This is Kingdom.](https://www.facebook.com/reel/1498483081645575/) | – | –s | 0 |
-| 2026-12-20 | [Listen to this twice. Then tell me what the Spirit revealed to you.](https://www.facebook.com/reel/1160574640114045/) | – | –s | 0 |
-| 2026-12-19 | [The truth cuts deep, but it sets you free. Who felt that?](https://www.facebook.com/reel/1917274622596662/) | – | –s | 0 |
-| 2026-12-19 | [Stop scrolling. This is for you. What stood out?](https://www.facebook.com/reel/1155405050647059/) | – | –s | 0 |
+| 2026-12-28 | [This is the word for somebody today. Tag them below.](https://www.facebook.com/reel/1695063792298907/) | – | –s | 0 |
+| 2026-12-27 | [Play this for someone who thinks they know the Bible.](https://www.facebook.com/reel/1125998450460683/) | – | –s | 0 |
+| 2026-12-27 | [How many of you have been believing the wrong thing about this?](https://www.facebook.com/reel/1754617886041947/) | – | –s | 0 |
+| 2026-12-26 | [How many of you have been believing the wrong thing about this?](https://www.facebook.com/reel/2475879176520097/) | – | –s | 0 |
+| 2026-12-26 | [This changes everything once you understand it. Agree or disagree?](https://www.facebook.com/reel/1944503686727555/) | – | –s | 0 |
 
 ## Top 5 other posts
 
 | Date | Type | Post | Reach | Engagement |
 |---|---|---|---|---|
-| 2026-12-20 | Website ad / image | [Ever feel faith is just a distant circle?](https://www.facebook.com/1540888218075155/posts/1627400749423901) | – | 0 |
-| 2026-12-20 | Website ad / image | [Brothers and sisters, the Lord has declared in Isaiah 40:31 that those](https://www.facebook.com/1540888218075155/posts/1627296086101034) | – | 0 |
-| 2026-12-19 | Website ad / image | [What kingdom impact will your generosity create today?](https://www.facebook.com/1540888218075155/posts/1626344352862874) | – | 0 |
-| 2026-12-19 | Website ad / image | [We’re gathering the Kingdom together.](https://www.facebook.com/1540888218075155/posts/1626263306204312) | – | 0 |
-| 2026-12-18 | Website ad / image | [Do you crave truth that steadies your steps, not another feed of fluff](https://www.facebook.com/1540888218075155/posts/1625324122964897) | – | 0 |
+| 2026-12-27 | Website ad / image | [Ever feel faith is just a circle you watch from the outside?](https://www.facebook.com/1540888218075155/posts/1635599435270699) | – | 0 |
+| 2026-12-27 | Website ad / image | [Beloved, the Lord has already secured your victory; your faith is the ](https://www.facebook.com/1540888218075155/posts/1635500081947301) | – | 0 |
+| 2026-12-26 | Website ad / image | [Do you see the harvest that your giving can bring?](https://www.facebook.com/1540888218075155/posts/1634499768713999) | – | 0 |
+| 2026-12-26 | Website ad / image | [We’re gathering for worship, and you’re invited.](https://www.facebook.com/1540888218075155/posts/1634406012056708) | – | 0 |
+| 2026-12-25 | Website ad / image | [Are you tired of empty feeds and craving real Kingdom intelligence?](https://www.facebook.com/1540888218075155/posts/1633380345492608) | – | 0 |
 
 ## Metrics Meta did not return
 
