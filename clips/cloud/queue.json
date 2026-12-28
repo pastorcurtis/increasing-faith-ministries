@@ -2396,8 +2396,10 @@
     },
     {
       "file": "Blast_from_the_Past_11m00s_p3_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "1695063792298907",
+      "posted_at": "2026-12-28T00:34:24Z"
     },
     {
       "file": "Blast_from_the_Past_6m00s_p2_square.mp4",
@@ -2527,8 +2529,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 342,
-    "remaining": 26,
-    "last_updated": "2026-12-27T18:42:23Z"
+    "posted": 343,
+    "remaining": 25,
+    "last_updated": "2026-12-28T00:34:24Z"
   }
 }
