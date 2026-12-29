@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-29",
+  "day": 2,
+  "label": "Prayer",
+  "destination": "https://increasingfaith.net/prayer.html",
+  "button": "SEND YOUR REQUEST",
+  "copy": {
+    "headline": "You carry a prayer no one knows you’ve spoken",
+    "subhead": "Send it to pastors Curtis and Tammy; they will lift it before the throne",
+    "hook": "A hidden burden deserves a holy hearing.",
+    "body": "What are you holding back? Submit your request and know that pastors Curtis and Tammy will pray over it personally, no formality required. This is not a signup; it is a Kingdom exchange. Your silence meets their intercession."
+  },
+  "caption": "A hidden burden deserves a holy hearing.\n\n→ https://increasingfaith.net/prayer.html\n\nWhat are you holding back? Submit your request and know that pastors Curtis and Tammy will pray over it personally, no formality required. This is not a signup; it is a Kingdom exchange. Your silence meets their intercession.\n\n#PrayerFocus #KingdomOfGod #Intercession",
+  "hashtags": [
+    "#PrayerFocus",
+    "#KingdomOfGod",
+    "#Intercession"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-29.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1637726271724682",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-29T22:36:20.287Z",
+  "testMode": false
+}
