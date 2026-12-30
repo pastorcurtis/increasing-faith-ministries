@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-30",
+  "day": 3,
+  "label": "Visit",
+  "destination": "https://increasingfaith.net/visit.html",
+  "button": "PLAN YOUR VISIT",
+  "copy": {
+    "headline": "Your first Sunday can be at 12 noon in Southfield",
+    "subhead": "Join Pastor Curtis and Pastor Tammy in person or tune in online at 8:15 am",
+    "hook": "Ever wonder what a true Kingdom gathering feels like?",
+    "body": "What would it mean for you to sit in the sanctuary at 24301 Telegraph? Or to start your day with the Hour of Power at 8:15 am? Choose the place God is calling you to and let us know how you’ll step in."
+  },
+  "caption": "Ever wonder what a true Kingdom gathering feels like?\n\n→ https://increasingfaith.net/visit.html\n\nWhat would it mean for you to sit in the sanctuary at 24301 Telegraph? Or to start your day with the Hour of Power at 8:15 am? Choose the place God is calling you to and let us know how you’ll step in.\n\n#KingdomOfGod #Detroit #IncreasingFaith",
+  "hashtags": [
+    "#KingdomOfGod",
+    "#Detroit",
+    "#IncreasingFaith"
+  ],
+  "usedFallback": false,
+  "graphic": "ad-2026-12-30.png",
+  "postingResult": {
+    "success": true,
+    "postId": "93332671526_1638826721614637",
+    "mode": "photo"
+  },
+  "postedAt": "2026-12-30T22:41:25.462Z",
+  "testMode": false
+}
