@@ -2431,8 +2431,10 @@
     },
     {
       "file": "Call_no_man_your_Father_11m00s_p3_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "1851769312761387",
+      "posted_at": "2026-12-30T20:32:25Z"
     },
     {
       "file": "Call_no_man_your_Father_6m00s_p2_square.mp4",
@@ -2537,8 +2539,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 347,
-    "remaining": 21,
-    "last_updated": "2026-12-30T01:46:00Z"
+    "posted": 348,
+    "remaining": 20,
+    "last_updated": "2026-12-30T20:32:25Z"
   }
 }
