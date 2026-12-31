@@ -2445,8 +2445,10 @@
     },
     {
       "file": "Call_no_man_your_Father_1m00s_p1_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-15T20:34:49"
+      "posted": true,
+      "added_at": "2026-12-15T20:34:49",
+      "video_id": "1042675511694633",
+      "posted_at": "2026-12-31T20:46:44Z"
     },
     {
       "file": "Love_Tells_the_Truth_and_Lets_People_Cho_0m02s_square.mp4",
@@ -2541,8 +2543,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 349,
-    "remaining": 19,
-    "last_updated": "2026-12-31T01:29:44Z"
+    "posted": 350,
+    "remaining": 18,
+    "last_updated": "2026-12-31T20:46:44Z"
   }
 }
