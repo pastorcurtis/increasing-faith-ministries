@@ -1,10 +1,15 @@
 {
   "problems": {
+    "tiktok-tiktok-has-nothing-scheduled-after": {
+      "first_seen": "2026-12-31T19:08:33.802220+00:00",
+      "text": "**TikTok:** TikTok has nothing scheduled after Dec 31 18:00 -- the account is (or is about to go) quiet.",
+      "detections": 1
+    },
     "ai-model-s-no-longer-exist": {
       "first_seen": "2026-10-28T17:29:04.463612+00:00",
       "text": "2 AI model(s) NO LONGER EXIST at the provider -- content generation will 404: `nvidia/nemotron-3-super-120b-a12b:free (social-agent/config.js -> OpenRouter (nemotron)); nvidia/nemotron-3-super-120b-a12b:free (newsletter-agent/config.js -> OpenRouter (nemotron))`. List what is actually served with `curl -H \"Authorization: Bearer $GROQ_API_KEY\" https://api.groq.com/openai/v1/models` or `curl https://openrouter.ai/api/v1/models`, then repoint the config.",
-      "detections": 22
+      "detections": 23
     }
   },
-  "last_run": "2026-12-28T21:44:21.220442+00:00"
+  "last_run": "2026-12-31T19:08:33.802220+00:00"
 }
