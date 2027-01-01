@@ -1,5 +1,14 @@
 [
   {
+    "dateKey": "2027-01",
+    "title": "The Kingdom Report",
+    "dateString": "January 2027",
+    "theme": "New Kingdom Beginnings",
+    "generatedAt": "2027-01-01T21:02:58.758Z",
+    "jsonFile": "2027-01.json",
+    "htmlFile": "2027-01.html"
+  },
+  {
     "dateKey": "2026-12",
     "title": "The Kingdom Report",
     "dateString": "December 2026",
