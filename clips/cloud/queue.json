@@ -2459,8 +2459,10 @@
     },
     {
       "file": "Are_You_Seeking_Healing_or_Just_a_Trigge_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-17T07:32:03"
+      "posted": true,
+      "added_at": "2026-12-17T07:32:03",
+      "video_id": "1566945041926106",
+      "posted_at": "2027-01-01T21:09:20Z"
     },
     {
       "file": "Faith_Should_Prepare_You_for_Life_s_Hard_0m05s_square.mp4",
@@ -2545,8 +2547,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 351,
-    "remaining": 17,
-    "last_updated": "2027-01-01T01:47:27Z"
+    "posted": 352,
+    "remaining": 16,
+    "last_updated": "2027-01-01T21:09:20Z"
   }
 }
