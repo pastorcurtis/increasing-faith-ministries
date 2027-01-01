@@ -1,0 +1,69 @@
+{
+  "date": "2027-01-01",
+  "day": 5,
+  "theme": "Kingdom Intelligence",
+  "themeType": "newsletter_teaser",
+  "targetPage": "https://increasingfaith.net/newsletter.html",
+  "posts": {
+    "facebook": {
+      "content": "Pastor Curtis just uncovered a biblical strategy the Kingdom is using right now to turn every economic downturn into a harvest for God’s people. The insight reveals how a Psalm‑based principle is already reshaping local ministries and creating supply lines you can tap into this week.  \n\nAre you ready to align your resources with the Kingdom’s current “harvest code”?  What step will you take today to position yourself in that flow?",
+      "hashtags": [
+        "#KingdomCitizen",
+        "#JesusIsLord",
+        "#KingdomOfGod"
+      ],
+      "cta": "\n\nRead the full Kingdom Report\nhttps://increasingfaith.net/newsletter.html",
+      "fullPost": "Pastor Curtis just uncovered a biblical strategy the Kingdom is using right now to turn every economic downturn into a harvest for God’s people. The insight reveals how a Psalm‑based principle is already reshaping local ministries and creating supply lines you can tap into this week.  \n\nAre you ready to align your resources with the Kingdom’s current “harvest code”?  What step will you take today to position yourself in that flow?\n\nRead the full Kingdom Report\nhttps://increasingfaith.net/newsletter.html\n\n#KingdomCitizen #JesusIsLord #KingdomOfGod",
+      "graphicPath": "/home/runner/work/increasing-faith-ministries/increasing-faith-ministries/social-agent/output/2027-01-01.png",
+      "pullQuote": "Turn every economic downturn into a harvest for God’s people",
+      "attribution": "Kingdom Intelligence"
+    },
+    "instagram": {
+      "content": "The Kingdom Report drops tomorrow with a revelation that’s reshaping how we claim territory. Pastor Curtis uncovers a forgotten prophecy in Daniel 12 that outlines the exact moment the enemy’s stronghold collapses— and the strategic steps you must take now.  \n\nAre you ready to align your prayer schedule with the divine timetable?",
+      "hashtags": [
+        "#KingdomLiving",
+        "#KingdomOfGod",
+        "#Jesus",
+        "#IncreasingFaith",
+        "#Faith",
+        "#KingdomCitizen",
+        "#JesusIsLord",
+        "#IFM"
+      ],
+      "cta": "\n\nRead the full Kingdom Report → Link in bio",
+      "fullPost": "The Kingdom Report drops tomorrow with a revelation that’s reshaping how we claim territory. Pastor Curtis uncovers a forgotten prophecy in Daniel 12 that outlines the exact moment the enemy’s stronghold collapses— and the strategic steps you must take now.  \n\nAre you ready to align your prayer schedule with the divine timetable?\n\nRead the full Kingdom Report → Link in bio\n\n#KingdomLiving #KingdomOfGod #Jesus #IncreasingFaith #Faith #KingdomCitizen #JesusIsLord #IFM"
+    },
+    "tiktok": {
+      "content": "The Kingdom Report reveals how the new “Harvest Law” in Revelation 14 will unlock financial breakthrough for believers this season. Pastor Curtis explains the exact prayer pattern to activate it—only a few will grasp it now. Are you ready to claim what God’s kingdom has already ordained?",
+      "hashtags": [
+        "#Faith",
+        "#IncreasingFaith",
+        "#KingdomOfGod",
+        "#Jesus",
+        "#KingdomCitizen"
+      ],
+      "cta": "\n\nRead the full Kingdom Report → Link in bio",
+      "fullPost": "The Kingdom Report reveals how the new “Harvest Law” in Revelation 14 will unlock financial breakthrough for believers this season. Pastor Curtis explains the exact prayer pattern to activate it—only a few will grasp it now. Are you ready to claim what God’s kingdom has already ordained?\n\nRead the full Kingdom Report → Link in bio\n\n#Faith #IncreasingFaith #KingdomOfGod #Jesus #KingdomCitizen"
+    }
+  },
+  "generatedAt": "2027-01-01T21:09:03.396Z",
+  "postingResults": {
+    "facebook": {
+      "success": true,
+      "postId": "93332671526_1641151174715525",
+      "mode": "photo"
+    },
+    "instagram": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    },
+    "tiktok": {
+      "success": true,
+      "posted": false,
+      "method": "manual_copy"
+    }
+  },
+  "postedAt": "2027-01-01T21:09:08.314Z",
+  "testMode": false
+}
