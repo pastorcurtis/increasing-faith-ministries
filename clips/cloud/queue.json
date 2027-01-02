@@ -2466,8 +2466,10 @@
     },
     {
       "file": "Faith_Should_Prepare_You_for_Life_s_Hard_0m05s_square.mp4",
-      "posted": false,
-      "added_at": "2026-12-17T07:32:03"
+      "posted": true,
+      "added_at": "2026-12-17T07:32:03",
+      "video_id": "1078532805280118",
+      "posted_at": "2027-01-02T01:49:01Z"
     },
     {
       "file": "When_Faith_Needs_a_Practical_Strategy_0m02s_square.mp4",
@@ -2547,8 +2549,8 @@
   ],
   "stats": {
     "total": 368,
-    "posted": 352,
-    "remaining": 16,
-    "last_updated": "2027-01-01T21:09:20Z"
+    "posted": 353,
+    "remaining": 15,
+    "last_updated": "2027-01-02T01:49:01Z"
   }
 }
